@@ -1,0 +1,152 @@
+body{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: pink;
+    text-align: center;
+    color: black;
+}
+header {
+    background-color: white;
+    padding: 12px 15px;
+    border-bottom: 3px solid hotpink;
+}
+
+.menu-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.btn{
+    text-decoration: none;
+    background-color: hotpink;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 2px solid white;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    background-color: black;
+    color: hotpink;
+    box-shadow: 0 0 15px hotpink;
+}
+
+.hero {
+    min-height: 140px;
+    padding: 20px;
+    background: linear-gradient(135deg, hotpink, lightpink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 32px;
+    color: white;
+    margin: 0;
+    text-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
+}
+
+.hero-subtitle {
+    font-size: 22px;
+    color: white;
+    margin: 8px 0 0 0;
+}
+
+section {
+    padding: 25px 20px;
+}
+
+.about {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.charmmy {
+    background: linear-gradient(180deg, rgba(255, 182, 193, 0.45), rgba(255, 255, 255, 0.5));
+}
+
+h2 {
+    font-size: 26px;
+    color: black;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 20px;
+    color: hotpink;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.content-box {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid hotpink;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(255, 105, 180, 0.2);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.content-box {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.text-block {
+    display: flex;
+    flex-direction: column;
+    max-width: 460px;
+    text-align: left;
+}
+
+.info-list {
+    margin: 0;
+    padding-left: 20px;
+}
+
+li {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.description-text {
+    max-width: 460px;
+    font-size: 17px;
+    line-height: 1.5;
+    color: black;
+    margin: 0;
+    text-align: left;
+}
+
+footer {
+    padding: 15px 20px;
+    background-color: white;
+    border-top: 2px solid hotpink;
+}
+
+.footer-text {
+    font-size: 15px;
+    color: hotpink;
+    margin: 0;
+}
